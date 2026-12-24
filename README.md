@@ -116,7 +116,7 @@ Most of my recent engineering has been on systems that never stop receiving data
 | August 2020 — January 2021 | Back-End Developer | Unifi Solutions · Damascus, Syria (Remote, Part-time) |
 | May 2019 — April 2021 | Full-Stack Developer | We Media · Damascus, Syria |
 
-**Education** — Bachelor of Information Engineering (Artificial Intelligence), Arab International University, Damascus, Syria. October 2016 - February 2022, GPA 3.25 out of 4.00.
+**Education** — Bachelor of Information Engineering (Artificial Intelligence), Arab International University, Damascus, Syria. October 2016 to February 2022, GPA 3.25 out of 4.00.
 <!-- EXPERIENCE:END -->
 
 </details>
